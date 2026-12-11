@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1147-longest-chunked-palindrome-decomposition](https://github.com/dhanushkaran5/Leetcode_problems/tree/master/1147-longest-chunked-palindrome-decomposition) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/dhanushkaran5/Leetcode_problems/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/dhanushkaran5/Leetcode_problems/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
+| [3983-subsequence-after-one-replacement](https://github.com/dhanushkaran5/Leetcode_problems/tree/master/3983-subsequence-after-one-replacement) |
 ## Stack
 |  |
 | ------- |
@@ -38,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0019-remove-nth-node-from-end-of-list](https://github.com/dhanushkaran5/Leetcode_problems/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [1147-longest-chunked-palindrome-decomposition](https://github.com/dhanushkaran5/Leetcode_problems/tree/master/1147-longest-chunked-palindrome-decomposition) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/dhanushkaran5/Leetcode_problems/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
+| [3983-subsequence-after-one-replacement](https://github.com/dhanushkaran5/Leetcode_problems/tree/master/3983-subsequence-after-one-replacement) |
 ## Array
 |  |
 | ------- |
