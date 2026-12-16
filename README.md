@@ -43,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/dhanushkaran5/Leetcode_problems/tree/master/0001-two-sum) |
 | [0033-search-in-rotated-sorted-array](https://github.com/dhanushkaran5/Leetcode_problems/tree/master/0033-search-in-rotated-sorted-array) |
 | [0041-first-missing-positive](https://github.com/dhanushkaran5/Leetcode_problems/tree/master/0041-first-missing-positive) |
 | [0084-largest-rectangle-in-histogram](https://github.com/dhanushkaran5/Leetcode_problems/tree/master/0084-largest-rectangle-in-histogram) |
@@ -140,6 +141,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/dhanushkaran5/Leetcode_problems/tree/master/0001-two-sum) |
 | [0041-first-missing-positive](https://github.com/dhanushkaran5/Leetcode_problems/tree/master/0041-first-missing-positive) |
 | [0127-word-ladder](https://github.com/dhanushkaran5/Leetcode_problems/tree/master/0127-word-ladder) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/dhanushkaran5/Leetcode_problems/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
